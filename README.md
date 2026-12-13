@@ -1,24 +1,8 @@
-# vuega
+# Grünpflege Schank – Website
 
-## Project setup
-```
-npm install
-```
+Statische Seite ohne Build-Schritt. Alle Dateien, die veröffentlicht werden, liegen in `site/`:
+`index.html`, `styles.css`, `script.js`, Schriften in `fonts/`, Deko in `deko/`, Fotos in `web-images/`.
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+IONOS Deploy Now lädt den Ordner `site/` direkt hoch (siehe `.github/workflows/greencomp-build.yaml`).
 
-### Compiles and minifies for production
-```
-npm run build
-```
-
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+Die frühere Vue-Seite ist unverändert im Branch `alte-seite-vue` gesichert.
